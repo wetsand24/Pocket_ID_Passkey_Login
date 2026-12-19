@@ -1,0 +1,19 @@
+services:
+  pocket-id:
+    image: pocketid/pocket-id:v3
+    container_name: pocket-id
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - pocket-id-data:/app/data
+      - pocket-id-cache:/app/cache
+    networks:
+      - proxy          # change this to your proxy's network name
+
+volumes:
+  pocket-id-data:
+  pocket-id-cache:
+
+networks:
+  proxy:               # and change it here too
+    external: true
