@@ -2,6 +2,8 @@
 
 These are the files, settings and commands from my Pocket ID video. I tested everything here in a lab on December 17, 2026, except the parts marked as not tested.
 
+Video: https://youtu.be/9YG5oiCu28E
+
 | App | Version I used |
 |---|---|
 | Pocket ID | 3.2.0 |
